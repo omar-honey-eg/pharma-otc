@@ -1,5 +1,5 @@
 /* صيدلي OTC - service worker (offline shell) */
-const CACHE = 'pharma-otc-v1';
+const CACHE = 'pharma-otc-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
