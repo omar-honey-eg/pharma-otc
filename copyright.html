@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حقوق الملكية والنشر والفهرسة | صيدلي OTC</title>
+<meta name="description" content="سياسة الخصوصية — صيدلي OTC">
+<link rel="canonical" href="https://omar-honey-eg.github.io/pharma-otc/copyright.html">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; background: linear-gradient(160deg, #0d3b2e 0%, #14532d 50%, #166534 100%); min-height: 100vh; color: #fff; display: flex; flex-direction: column; align-items: center; }
+  .app { width: 100%; max-width: 460px; padding: 20px 16px 32px; }
+  header { text-align: center; padding: 12px 0 8px; }
+  header .logo { }
+  .logo-badge { display: inline-block; background: #fde68a; color: #14532d; font-weight: 900; font-size: 22px; letter-spacing: 2px; padding: 9px 20px; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  header h1 { font-size: 26px; margin-top: 6px; }
+  header p { color: #b7e4c7; font-size: 13.5px; margin-top: 4px; line-height: 1.7; }
+  .card { background: rgba(255,255,255,0.97); color: #1a2e22; border-radius: 18px; padding: 20px 16px; margin-top: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+  .label { font-size: 14px; font-weight: 700; color: #14532d; margin-bottom: 8px; display: block; }
+  textarea { width: 100%; min-height: 86px; border: 2px solid #d1d5db; border-radius: 12px; padding: 12px; font-size: 16px; font-family: inherit; resize: vertical; background: #fff; color: #1a2e22; line-height: 1.6; }
+  textarea:focus { outline: none; border-color: #166534; }
+  .hint { font-size: 12px; color: #6b7280; margin-top: 6px; line-height: 1.6; }
+  .btn { display: block; width: 100%; background: #166534; color: #fff; border: none; border-radius: 12px; padding: 14px; font-size: 17px; font-weight: 600; cursor: pointer; transition: transform .1s, background .2s; font-family: inherit; }
+  .btn:hover { background: #14532d; }
+  .btn:active { transform: scale(.97); }
+  .btn.secondary { background: #e5e7eb; color: #1a2e22; }
+  .btn.secondary:hover { background: #d1d5db; }
+  .btn.mt { margin-top: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .ic { width: 18px; height: 18px; vertical-align: -4px; margin-left: 5px; flex: none; }
+  .ic-lg { width: 20px; height: 20px; vertical-align: -5px; margin-left: 7px; }
+  .chip { display: inline-flex; direction: rtl; align-items: center; gap: 2px; background: #ecfdf5; border: 1.5px solid #a7f3d0; color: #14532d; border-radius: 20px; padding: 8px 12px; font-size: 13.5px; font-family: inherit; cursor: pointer; transition: background .15s; }
+  .chip:hover { background: #d1fae5; }
+  .divider { height: 1px; background: #e5e7eb; margin: 16px 0; }
+  .err { background: #fef2f2; border-right: 4px solid #ef4444; color: #7f1d1d; padding: 10px 12px; border-radius: 8px; font-size: 13.5px; margin-top: 12px; line-height: 1.7; }
+  .matched { font-size: 13px; color: #166534; margin-top: 10px; }
+  .hud { display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: #dcfce7; margin-top: 14px; }
+  .hud .pill { display: inline-flex; direction: rtl; align-items: center; background: rgba(255,255,255,.15); padding: 4px 12px; border-radius: 20px; }
+  .hud .pill .ic { width: 16px; height: 16px; margin-left: 4px; }
+  .progress { height: 8px; background: rgba(255,255,255,.2); border-radius: 10px; margin-top: 10px; overflow: hidden; }
+  .progress > div { height: 100%; background: #4ade80; border-radius: 10px; transition: width .3s; }
+  .q-tag { display: inline-block; background: #dcfce7; color: #14532d; font-size: 12px; padding: 3px 10px; border-radius: 20px; margin-bottom: 10px; }
+  .q-text { font-size: 19px; font-weight: 700; line-height: 1.5; }
+  .answers { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+  .ans { background: #f3f4f6; border: 2px solid #e5e7eb; border-radius: 12px; padding: 13px 14px; font-size: 15.5px; text-align: right; cursor: pointer; transition: all .15s; color: #1a2e22; font-family: inherit; line-height: 1.5; }
+  .ans:hover { border-color: #166534; background: #ecfdf5; }
+  .banner { border-radius: 12px; padding: 14px; margin-bottom: 14px; font-size: 14.5px; line-height: 1.7; }
+  .banner.danger { background: #7f1d1d; color: #fff; }
+  .banner.warn { background: #fffbeb; color: #78350f; border: 1.5px solid #fbbf24; }
+  .banner.ok { background: #ecfdf5; color: #14532d; border: 1.5px solid #6ee7b7; }
+  .banner .rf { margin-top: 6px; font-size: 13px; opacity: .95; line-height: 1.7; }
+  .sec-title { font-size: 14.5px; font-weight: 800; color: #14532d; margin: 16px 0 8px; }
+  .note { font-size: 13px; color: #444; line-height: 1.75; background: #f9fafb; border-radius: 8px; padding: 9px 11px; margin-bottom: 6px; }
+  .drug { border: 1.5px solid #e5e7eb; border-radius: 12px; padding: 12px; margin-bottom: 10px; background: #fff; }
+  .drug-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .drug-name { font-weight: 800; font-size: 15.5px; color: #14532d; }
+  .drug-active { font-size: 11.5px; color: #6b7280; direction: ltr; }
+  .drug-trade { font-size: 12px; color: #6b7280; margin-top: 3px; }
+  .drug-row { font-size: 13.5px; color: #333; line-height: 1.7; margin-top: 7px; }
+  .drug-row span { font-weight: 700; color: #14532d; }
+  .drug-caution { font-size: 12.5px; color: #7f1d1d; background: #fef2f2; border-radius: 8px; padding: 7px 9px; margin-top: 8px; line-height: 1.7; }
+  .drug-caution span { font-weight: 700; }
+  .rf-item { font-size: 13px; color: #444; line-height: 1.8; }
+  .sum { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; padding: 6px 0; border-bottom: 1px dashed #e5e7eb; color: #555; }
+  .sum b { color: #14532d; text-align: left; }
+  .refer { background: #fffbeb; border-right: 4px solid #f59e0b; padding: 10px 12px; border-radius: 8px; font-size: 13.5px; line-height: 1.8; color: #444; margin-top: 14px; }
+  .about { margin-top: 14px; font-size: 13.5px; }
+  .about summary { cursor: pointer; font-weight: 700; color: #166534; }
+  .about p { color: #444; line-height: 1.85; margin-top: 8px; font-size: 13px; }
+  .g-item { border-bottom: 1px solid #e5e7eb; padding: 10px 0; }
+  .g-item summary { cursor: pointer; font-weight: 700; font-size: 15px; color: #14532d; }
+  .g-count { font-size: 12px; color: #6b7280; font-weight: 400; }
+  .g-intro { font-size: 12.5px; color: #555; line-height: 1.7; margin: 8px 0; }
+  .g-drug { font-size: 12.5px; color: #333; line-height: 1.7; padding: 4px 0; }
+  .disclaimer { margin-top: 18px; font-size: 11.5px; color: #b7e4c7; text-align: center; line-height: 1.75; }
+  .credit { margin-top: 12px; text-align: center; font-size: 13px; font-weight: 700; color: #fde68a; }
+  .hidden { display: none; }
+</style>
+<style>body{padding:18px 0}.legal-card{background:#fff;border-radius:16px;padding:22px 18px;max-width:780px;margin:0 auto;line-height:1.9}h2{font-size:17px;margin:22px 0 8px}p,li{font-size:15.5px}.upd{opacity:.7;font-size:13px}.legal-top{max-width:780px;margin:0 auto 10px;font-size:14px}.legal-top a{font-weight:600}</style>
+</head>
+<body>
+<div class="legal-top"><a href="./">← رجوع للصفحة الرئيسية</a></div>
+<div class="legal-card">
+<h1>سياسة الخصوصية</h1>
+<p class="upd">آخر تحديث: ٢٠ ديسمبر ٢٠٢٦</p>
+<p>الصفحة دي بتقول لك إيه اللي بيتجمع لما تستخدم صيدلي OTC، وإيه اللي مش بيتجمع.</p>
+<h2>الشكوى اللي بتكتبها</h2>
+<p>الشكوى اللي بتكتبها في الصندوق بتتقرا في متصفحك بس، عشان التطبيق يطابقها مع قائمة الشكاوى. مفيش سيرفر بيستقبلها، ومفيش نسخة منها عندنا، ومش بتتحفظ بعد ما تقفل الصفحة.</p>
+<h2>مفيش حسابات ولا تسجيل</h2>
+<p>التطبيق مابيطلبش اسم ولا إيميل ولا رقم تليفون ولا تسجيل دخول، ومفيش ملف شخصي ولا قاعدة بيانات مستخدمين. عشان كده مفيش بيانات شخصية عن المرضى بتتجمع — وده مقصود.</p>
+<h2>عداد الزيارات</h2>
+<p>فيه عدّاد زيارات مجهول (<b>GoatCounter</b>) بيعدّ فتح الصفحات من غير كوكيز ومن غير ما يعرّف مين انت، ومش بيستخدم لأي دعاية.</p>
+<h2>سجلات الاستضافة</h2>
+<p>التطبيق مستضاف على GitHub Pages، والاستضافة بتسجّل بيانات تقنية معتادة عن الطلبات (زي عنوان IP ووقت الطلب) لأغراض الأمان والتشغيل، وفق سياسة GitHub.</p>
+<h2>مفيش إعلانات ولا تتبع</h2>
+<p>مفيش إعلانات، ومفيش جوجل أناليتكس، ومفيش بكسل تتبع، ومفيش مشاركة بيانات مع أي جهة.</p>
+<h2>حقوقك والتغييرات</h2>
+<p>بما إننا مابنحتفظش ببيانات شخصية، فمفيش ملف شخصي تطلبه أو تحذفه. أي سؤال عن الخصوصية: <a href="mailto:hamdyomar532@gmail.com">hamdyomar532@gmail.com</a>. ولو غيّرنا حاجة هنحدّث الصفحة دي والتاريخ اللي فوق.</p>
+</div>
+<footer class="legal-links" style="max-width:780px;margin:0 auto;padding:18px 16px 36px;font-size:13.5px;line-height:2;text-align:center;opacity:.92"><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="license.html">الترخيص والمصادر</a> · <a href="medical.html">الإفصاح الطبي</a> · <a href="copyright.html">حقوق الملكية</a> · <a href="https://t.me/instinct_telegram_bot" rel="noopener">تواصل معنا على تليجرام</a></footer>
+</body>
+</html>
